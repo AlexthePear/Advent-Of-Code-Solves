@@ -9,9 +9,8 @@ def main():
     for i in range(0, -6, -1):
         input.append(colors[i] * freq[colors[i]])
     
-
     input = "".join(input)
-    
+
     curr_char = "r"
     ans = 0
     for c in input:
