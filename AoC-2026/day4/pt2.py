@@ -9,11 +9,9 @@ def main():
 
     ans = 0
     line = "".join(raw)
-    print(line)
     n = len(line)
     for p in range(1, n):
         pattern = list(line[:p])
-        print(pattern)
         flag = True
         for j in range(p, n, p):
             for i, c in enumerate(line[j:j+p]):
